@@ -43,20 +43,40 @@ known_for:            "Turning complex problems into elegant solutions"
 ![Next.js](https://img.shields.io/badge/Next.js-0f0f0f?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-0f0f0f?style=flat-square&logo=angular&logoColor=DD0031)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0f0f0f?style=flat-square&logo=typescript&logoColor=3178C6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-0f0f0f?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Redux](https://img.shields.io/badge/Redux-0f0f0f?style=flat-square&logo=redux&logoColor=764ABC)
+![GraphQL](https://img.shields.io/badge/GraphQL-0f0f0f?style=flat-square&logo=graphql&logoColor=E10098)
+![Three.js](https://img.shields.io/badge/Three.js-0f0f0f?style=flat-square&logo=threedotjs&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0f0f0f?style=flat-square&logo=framer&logoColor=0055FF)
 
 **Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-0f0f0f?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-0f0f0f?style=flat-square&logo=express&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-0f0f0f?style=flat-square&logo=csharp&logoColor=239120)
 ![.NET](https://img.shields.io/badge/.NET-0f0f0f?style=flat-square&logo=dotnet&logoColor=512BD4)
 ![Python](https://img.shields.io/badge/Python-0f0f0f?style=flat-square&logo=python&logoColor=3776AB)
+![Django](https://img.shields.io/badge/Django-0f0f0f?style=flat-square&logo=django&logoColor=092E20)
+![REST API](https://img.shields.io/badge/REST_API-0f0f0f?style=flat-square&logo=fastapi&logoColor=009688)
+![WebSockets](https://img.shields.io/badge/WebSockets-0f0f0f?style=flat-square&logo=socketdotio&logoColor=white)
 
 **Database & Infrastructure**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f0f0f?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![MySQL](https://img.shields.io/badge/MySQL-0f0f0f?style=flat-square&logo=mysql&logoColor=4479A1)
 ![SQLite](https://img.shields.io/badge/SQLite-0f0f0f?style=flat-square&logo=sqlite&logoColor=003B57)
+![MongoDB](https://img.shields.io/badge/MongoDB-0f0f0f?style=flat-square&logo=mongodb&logoColor=47A248)
+![Prisma](https://img.shields.io/badge/Prisma-0f0f0f?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-0f0f0f?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![Firebase](https://img.shields.io/badge/Firebase-0f0f0f?style=flat-square&logo=firebase&logoColor=FFCA28)
 ![Docker](https://img.shields.io/badge/Docker-0f0f0f?style=flat-square&logo=docker&logoColor=2496ED)
+
+**Tools & Workflow**
+
+![Git](https://img.shields.io/badge/Git-0f0f0f?style=flat-square&logo=git&logoColor=F05032)
+![Figma](https://img.shields.io/badge/Figma-0f0f0f?style=flat-square&logo=figma&logoColor=F24E1E)
+![Linux](https://img.shields.io/badge/Linux-0f0f0f?style=flat-square&logo=linux&logoColor=FCC624)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-0f0f0f?style=flat-square&logo=githubactions&logoColor=2088FF)
 
 <br/>
 
@@ -91,8 +111,7 @@ known_for:            "Turning complex problems into elegant solutions"
 
 <div align="center">
 
-*"The more I learn, the more I realize how much I don't know —*
-*and that curiosity is the only compass worth following."*
+*"Simplicity is not the absence of complexity — it's the mastery of it."*
 
 </div>
 
