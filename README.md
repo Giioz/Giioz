@@ -1,130 +1,80 @@
 <div align="center">
 
-```
-██████╗ ██╗ ██████╗ ██████╗  ██████╗ ██╗
-██╔════╝ ██║██╔═══██╗██╔══██╗██╔════╝ ██║
-██║  ███╗██║██║   ██║██████╔╝██║  ███╗██║
-██║   ██║██║██║   ██║██╔══██╗██║   ██║██║
-╚██████╔╝██║╚██████╔╝██║  ██║╚██████╔╝██║
- ╚═════╝ ╚═╝ ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚═╝
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFB2&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;2%2B+Years+Building+Real-World+Apps;Clean+Architecture+%7C+Best+Practices;AI+Integrations+%7C+Always+Learning" alt="Typing SVG" />
+# Giorgi Mamaladze
+
+<img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=18&pause=1000&color=6366F1&center=true&vCenter=true&width=560&lines=Full+Stack+Developer;Building+Real-World+Products;Clean+Architecture+%26+Best+Practices;Always+Learning+%7C+Always+Shipping" alt="Typing SVG" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgi-mamaladze-a448b3266/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/mamaladzegiio/)
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Giioz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6366F1?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgi-mamaladze-a448b3266/)
+[![Instagram](https://img.shields.io/badge/Instagram-6366F1?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mamaladzegiio/)
+[![GitHub](https://img.shields.io/badge/GitHub-6366F1?style=flat-square&logo=github&logoColor=white)](https://github.com/Giioz)
+![Profile Views](https://komarev.com/ghpvc/?username=Giioz&color=6366F1&style=flat-square&label=views)
 
 </div>
 
----
+<br/>
 
-## `> whoami`
+## About
 
-```ts
-const giorgi: Developer = {
-  name:       "Giorgi Mamaladze",
-  role:       "Full Stack Developer",
-  location:   "Georgia 🇬🇪",
-  experience: "2+ years",
+Full Stack Developer with 2+ years of experience building production-grade applications — from e-commerce platforms to real-time communication systems. Focused on clean architecture, design patterns, and writing code that scales. Currently exploring AI integrations and leveling up across both frontend and backend.
 
-  currentFocus: [
-    "Building production-grade fullstack applications",
-    "Clean Architecture & Design Patterns",
-    "Microservices & Scalable Systems",
-    "AI Integrations into real-world products",
-  ],
+<br/>
 
-  workingOn: [
-    "E-commerce platforms",
-    "Real-time communication apps",
-    "Full Stack SaaS products",
-  ],
-
-  mindset: "Best practices aren't optional — they're the foundation.",
-};
-```
-
----
-
-## `> tech.stack`
+## Tech Stack
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-0f0f0f?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0f0f0f?style=flat-square&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-0f0f0f?style=flat-square&logo=angular&logoColor=DD0031)
+![TypeScript](https://img.shields.io/badge/TypeScript-0f0f0f?style=flat-square&logo=typescript&logoColor=3178C6)
 
 **Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-%235C2D91.svg?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0f0f0f?style=flat-square&logo=nodedotjs&logoColor=339933)
+![C#](https://img.shields.io/badge/C%23-0f0f0f?style=flat-square&logo=csharp&logoColor=239120)
+![.NET](https://img.shields.io/badge/.NET-0f0f0f?style=flat-square&logo=dotnet&logoColor=512BD4)
+![Python](https://img.shields.io/badge/Python-0f0f0f?style=flat-square&logo=python&logoColor=3776AB)
 
-**Databases**
+**Database & Infrastructure**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**DevOps & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## `> github.stats`
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Giioz&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00FFB2&icon_color=00FFB2&text_color=c9d1d9"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giioz&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FFB2&text_color=c9d1d9"/>
-
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Giioz&theme=dark&hide_border=true&background=0D1117&ring=00FFB2&fire=00FFB2&currStreakLabel=00FFB2)
-
-</div>
-
----
-
-## `> activity.log`
-
-<div align="center">
-
-[![Giorgi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Giioz&bg_color=0d1117&color=00FFB2&line=00FFB2&point=ffffff&area=true&hide_border=true)](https://github.com/Giioz)
-
-</div>
-
----
-
-## `> currently.exe`
-
-```bash
-$ git status
-> Shipping production features...
-> Exploring new architectures...
-> Integrating AI into real products...
-> Leveling up — always.
-```
-
----
-
-<div align="center">
-
-![Visitor Count](https://komarev.com/ghpvc/?username=Giioz&color=00FFB2&style=for-the-badge&label=PROFILE+VIEWS)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f0f0f?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-0f0f0f?style=flat-square&logo=mysql&logoColor=4479A1)
+![SQLite](https://img.shields.io/badge/SQLite-0f0f0f?style=flat-square&logo=sqlite&logoColor=003B57)
+![Docker](https://img.shields.io/badge/Docker-0f0f0f?style=flat-square&logo=docker&logoColor=2496ED)
 
 <br/>
 
-*"Code is not just instructions for machines — it's a craft."*
+## Stats
 
+<div align="center">
+
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=Giioz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6366F1&icon_color=6366F1&text_color=94a3b8"/>
+<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giioz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366F1&text_color=94a3b8"/>
+
+</div>
+
+<div align="center">
+
+![Streak](https://streak-stats.demolab.com?user=Giioz&theme=transparent&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1&sideLabels=94a3b8&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff)
+
+</div>
+
+<br/>
+
+## Activity
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Giioz&bg_color=0d1117&color=6366F1&line=6366F1&point=ffffff&area=true&area_color=6366F1&hide_border=true)](https://github.com/Giioz)
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=80&section=footer" />
 </div>
