@@ -23,6 +23,18 @@ Full Stack Developer with 2+ years of experience building production-grade appli
 
 <br/>
 
+## Fun Facts
+
+```yaml
+currently_learning:   "New frameworks & architectures — the map is always expanding"
+currently_building:   "E-commerce platforms, real-time apps & full stack products"
+obsessed_with:        "Clean code, best practices & systems that actually scale"
+always_asking:        "Is there a better way to do this?"
+known_for:            "Turning complex problems into elegant solutions"
+```
+
+<br/>
+
 ## Tech Stack
 
 **Frontend**
@@ -52,8 +64,8 @@ Full Stack Developer with 2+ years of experience building production-grade appli
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=Giioz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6366F1&icon_color=6366F1&text_color=94a3b8"/>
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giioz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366F1&text_color=94a3b8"/>
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=Giioz&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6366F1&icon_color=6366F1&text_color=94a3b8"/>
+<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giioz&layout=compact&hide_border=true&bg_color=0d1117&title_color=6366F1&text_color=94a3b8"/>
 
 </div>
 
@@ -70,6 +82,17 @@ Full Stack Developer with 2+ years of experience building production-grade appli
 <div align="center">
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Giioz&bg_color=0d1117&color=6366F1&line=6366F1&point=ffffff&area=true&area_color=6366F1&hide_border=true)](https://github.com/Giioz)
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+*"The more I learn, the more I realize how much I don't know —*
+*and that curiosity is the only compass worth following."*
 
 </div>
 
